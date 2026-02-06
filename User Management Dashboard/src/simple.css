@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+  }
+  
+  .container {
+    width: 90%;
+    margin: 20px auto;
+    background-color: #ffffff;
+    padding: 15px;
+  }
+  
+  h2 {
+    text-align: center;
+  }
+  
+  /* Filters */
+  .filters input,
+  .filters select,
+  .filters button {
+    padding: 6px;
+    margin-right: 6px;
+  }
+  
+  /* Table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+  }
+  
+  th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+  }
+  
+  th {
+    background-color: #eaeaea;
+  }
+  
+  /* Pagination */
+  .pagination button {
+    margin: 5px;
+    padding: 5px 10px;
+  }
